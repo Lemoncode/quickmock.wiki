@@ -26,3 +26,42 @@ then it will add "..." to the end
 
 
 _Both examples can be found in component: [button-shape.tsx](https://github.com/Lemoncode/quickmock/blob/main/src/common/components/front-components/button-shape.tsx)_
+
+## Roadmap
+
+### Community preview
+
+- Landing Page
+
+- About Us
+
+- Adjust size and proportions to a reference
+
+- Basic Shapes
+
+- Rich Shapes
+
+- Other Shapes
+
+- Inline Multiline Editing
+
+- Table Component
+
+- Richer and More Specific Properties Panel for Some Shapes
+
+- Image Component
+
+- Icon Component
+
+### Version 0.9
+
+- More Shapes
+
+
+- Multiple Selection
+
+- Copy-Paste from Clipboard
+
+### Version 1.0
+
+- Accessible
