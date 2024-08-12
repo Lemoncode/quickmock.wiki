@@ -149,3 +149,4 @@ canvasBounds.height = canvasBounds.height - canvasBounds.y + MARGIN; // 70 - 40 
 
 return canvasBounds;
 ````
+![calculatebounds](https://github.com/user-attachments/assets/ed51d913-e866-4910-bb49-1356faa2fc03)
