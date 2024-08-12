@@ -120,7 +120,7 @@ if (shapes.length === 0) {
 ````
 Este caso nunca debería darse ya que el botón debería aparecer `disabled`.
 #### Paso 4: Cálculo de límites
-Utilizaremos como ejemplo la siguiente figura: `{x: 50, y: 50, width: 100, height: 20}`
+Utilizaremos como ejemplo la siguiente figura: `{x: 50, y: 50, width: 100, height: 20}` y un `MARGIN:10`
 ````tsx
 shapes.forEach(shape => {
   // Calculate min x and y
