@@ -120,31 +120,32 @@ if (shapes.length === 0) {
 ````
 Este caso nunca debería darse ya que el botón debería aparecer `disabled`.
 #### Paso 4: Cálculo de límites
+Utilizaremos como ejemplo la siguiente figura: `{x: 50, y: 50, width: 100, height: 20}`
 ````tsx
 shapes.forEach(shape => {
   // Calculate min x and y
   if (shape.x < canvasBounds.x) {
-    canvasBounds.x = shape.x;
+    canvasBounds.x = shape.x;  // 50
   }
   if (shape.y < canvasBounds.y) {
-    canvasBounds.y = shape.y;
+    canvasBounds.y = shape.y; // 50
   }
 
   // Calculate max x and y
   if (shape.x + shape.width > canvasBounds.width) {
-    canvasBounds.width = shape.x + shape.width;
+    canvasBounds.width = shape.x + shape.width; // 150
   }
   if (shape.y + shape.height > canvasBounds.height) {
-    canvasBounds.height = shape.y + shape.height;
+    canvasBounds.height = shape.y + shape.height; // 70
   }
 });
 ````
 #### Paso 5: Cálculo de `width` y `height` final y aplicación del MARGIN
 ````tsx
-canvasBounds.x -= MARGIN;
-canvasBounds.y -= MARGIN;
-canvasBounds.width = canvasBounds.width - canvasBounds.x + MARGIN;
-canvasBounds.height = canvasBounds.height - canvasBounds.y + MARGIN;
+canvasBounds.x -= MARGIN; // 50 - 10 = 40
+canvasBounds.y -= MARGIN; // 50 - 10 = 40
+canvasBounds.width = canvasBounds.width - canvasBounds.x + MARGIN; // 150 - 40 + 10 = 120
+canvasBounds.height = canvasBounds.height - canvasBounds.y + MARGIN; // 70 - 40 + 10 = 40
 
 return canvasBounds;
 ````
