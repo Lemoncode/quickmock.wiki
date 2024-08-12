@@ -43,7 +43,7 @@ export const ExportButton = () => {
   };
 ````
 Condición Inicial: Comprueba si stageRef.current es diferente de `null`.
-### Paso 1 - Clonación y Escala: Clona el escenario original y restablece su escala.
+#### Paso 1 - Clonación y Escala: Clona el escenario original y restablece su escala.
 El motivo principal de trabajar con un clon del stage original es no modificar la escala ni el zoom impuesta por el usuario a la hora de realizar el export. Además, si trabajamos con el canvas original nos encontramos con la problemática de tener que ocultar y mostrar los transformers para que no aparezcan en la imagen, de esta manera nos olvidamos de ello.
 
 Podemos restablecer la escala del stage clonado sin miedo ya que se crea en el momento de cada exportación, para ello utilizamos la función:
@@ -52,8 +52,8 @@ const resetScale = (stage: Stage) => {
     stage.scale({ x: 1, y: 1 });
   };
 ````
-### Paso 2 - `calculateCanvasBounds`: Cálculo para determinar el área a exportar basado en las shapes dibujadas (seguir leyendo)
-### Paso 3 - Generación del Data URL
+#### Paso 2 - `calculateCanvasBounds`: Cálculo para determinar el área a exportar basado en las shapes dibujadas [(seguir leyendo)](#calculateCanvasBounds)
+#### Paso 3 - Generación del Data URL
 La función toDataURL se utiliza para exportar una imagen del canvas con configuraciones personalizables que definen el tipo de imagen y el área a capturar, lo utilizaremos sobre el stage clonado. [Konva Doc](https://konvajs.org/docs/data_and_serialization/Stage_Data_URL.html) 
 ````tsx
 const dataURL = clonedStage.toDataURL({
@@ -71,7 +71,7 @@ const dataURL = clonedStage.toDataURL({
 * `width`: Define la extensión horizontal del área a exportar.
 * `height`: Define la extensión vertical del área a exportar.
 * `pixelRatio`: Define la relación de píxeles para la exportación. Un valor de `2` significa que la imagen exportada tendrá el doble de resolución.
-### Pso 4 - Descarga de Imagen
+#### Paso 4 - Descarga de Imagen
 `createDownloadLink`: Genera un enlace de descarga con la Data URL de la imagen PNG que hemos definido anteriormente.
 ````tsx
 const createDownloadLink = (dataURL: string) => {
@@ -87,3 +87,64 @@ const createDownloadLink = (dataURL: string) => {
 2. Establece el atributo download para definir el nombre del archivo.
 3. Agrega el enlace al body del documento, dispara el evento de clic, y elimina el enlace.
 ## `calculateCanvasBounds`
+#### Paso 1: Definición de la interfaz
+````tsx
+export interface CanvasBounds {
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+}
+````
+Definimos el tipo de objeto a retornar, son los 4 párametros que necesitamos en la función toDataURL()
+#### Paso 2: Paso 3: Inicialización de constantes y variables
+````tsx
+const MARGIN = 10;
+const canvasBounds: CanvasBounds = {
+  x: Infinity,
+  y: Infinity,
+  width: 0,
+  height: 0,
+};
+````
+#### Paso 3: Guarda de Canvas vacío
+````tsx
+if (shapes.length === 0) {
+  return {
+    x: 0,
+    y: 0,
+    width: 0,
+    height: 0,
+  };
+}
+````
+Este caso nunca debería darse ya que el botón debería aparecer `disabled`.
+#### Paso 4: Cálculo de límites
+````tsx
+shapes.forEach(shape => {
+  // Calculate min x and y
+  if (shape.x < canvasBounds.x) {
+    canvasBounds.x = shape.x;
+  }
+  if (shape.y < canvasBounds.y) {
+    canvasBounds.y = shape.y;
+  }
+
+  // Calculate max x and y
+  if (shape.x + shape.width > canvasBounds.width) {
+    canvasBounds.width = shape.x + shape.width;
+  }
+  if (shape.y + shape.height > canvasBounds.height) {
+    canvasBounds.height = shape.y + shape.height;
+  }
+});
+````
+#### Paso 5: Cálculo de `width` y `height` final y aplicación del MARGIN
+````tsx
+canvasBounds.x -= MARGIN;
+canvasBounds.y -= MARGIN;
+canvasBounds.width = canvasBounds.width - canvasBounds.x + MARGIN;
+canvasBounds.height = canvasBounds.height - canvasBounds.y + MARGIN;
+
+return canvasBounds;
+````
