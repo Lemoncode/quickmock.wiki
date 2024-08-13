@@ -17,3 +17,5 @@ Right now, the shapes are divided thematically. In our example case, we want to 
 In the issue description you will find an +"approximation"+ of the code, which at least, will make the shape be displayed on the screen. Be careful! You will have to adapt this code so that the shape responds correctly to the transformations or logic requested in the issue.
 
 star-shape.tsx (Enlazar cuando esté lista)
+
+(in progress...)
