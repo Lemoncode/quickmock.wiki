@@ -152,10 +152,15 @@ In the `text` property will be temporarily store the name of the `svg` file.
 
 The initial modal we are going to implement:
 
+![image](https://github.com/user-attachments/assets/16e9cfed-6e56-4849-b7fb-33e27ccb7b45)
 
 The one we are going to implement in a second stage:
 
+![image](https://github.com/user-attachments/assets/2ab27f57-2ec6-4a53-8912-d1ae2d572946)
+
 And a more elaborated proposal (todo after the alfa deployment):
+
+![image](https://github.com/user-attachments/assets/00d700fd-09e2-44fb-ab68-781d6e0e0cf4)
 
 # Properties edit
 
