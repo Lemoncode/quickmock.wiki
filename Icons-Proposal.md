@@ -15,3 +15,22 @@ About UI, once you drop an icon if you double click on it (or via properties) yo
 
 # Details
 
+## Icon list
+
+Icons will store as static assets, but we need to be able to have a list of icons, and a way to group them by categories (not to be implemented on first instance), and a set of synonyms (e.g. a combobox can have many search terms: 'combobox', 'dropdown').
+
+We will create the following data structure:
+
+```ts
+// TODO: not sure if it will be /public
+const BASE_ICONS_URL = "/";
+
+// TODO Decide list of categories (just 4/5)
+type Category = 'IT' | 'business' | 'Ecommerce';
+
+interface IconInfo {
+   name : string;
+   searchTerms : string[];
+   categories : Category[];
+}
+```
