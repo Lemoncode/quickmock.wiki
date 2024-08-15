@@ -83,3 +83,61 @@ export interface ShapeModel {
   otherProps?: OtherProps;
 }
 ```
+
+# Shape
+
+You can start by adding an static url / info into the shape default creation (just to simplify), you can then:
+  - Load the asset, convert it to image.
+  - Use the React Konva `Image` component to render it.
+
+Example creating you own `SvgIcon` wrapper component:
+
+Install `use-image`:
+
+```bash
+npm install use-image --save
+```
+
+```tsx
+import React from 'react';
+import { Image } from 'react-konva';
+import useImage from 'use-image';
+
+interface SvgIconProps {
+  url: string; // URL to the SVG
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+}
+
+const SvgIcon: React.FC<SvgIconProps> = ({ url, x, y, width, height }) => {
+  const [image] = useImage(url);
+
+  return <Image image={image} x={x} y={y} width={width} height={height} />;
+};
+
+export default SvgIcon;
+```
+
+And usage of this component:
+
+```tsx
+import React from 'react';
+import { Stage, Layer } from 'react-konva';
+import SvgIcon from './SvgIcon';
+
+const App: React.FC = () => {
+  const svgIconUrl = 'http://localhost:3000/public/myicon.svg';
+
+  return (
+    <Stage width={window.innerWidth} height={window.innerHeight}>
+      <Layer>
+        <SvgIcon url={svgIconUrl} x={50} y={50} width={100} height={100} />
+      </Layer>
+    </Stage>
+  );
+};
+
+export default App;
+```
