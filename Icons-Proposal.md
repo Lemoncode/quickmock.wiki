@@ -167,3 +167,6 @@ And a more elaborated proposal (todo after the alfa deployment):
 About properties edition (sidebar), we will add to props:
   - Icon (show the name and a button [...] to change the icon (this will display the modal dialog).
   - Size (with the the five t-shirt sizes options: XS, S, M, L, XL)
+
+![image](https://github.com/user-attachments/assets/435d790d-5a13-4e2b-a198-3121b2f2a453)
+
