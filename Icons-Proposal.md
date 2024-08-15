@@ -141,3 +141,24 @@ const App: React.FC = () => {
 
 export default App;
 ```
+
+# Inline Edit
+
+Once we have the basics with the fixed icon being shown is time to add some additional user interface to let the user choose another icon from  a give gallery.
+
+Is time to enhance our inlineEditor (right now it just contains a simple input and a text area), we will enrich them adding a modal dialog that will let the user choose another icon.
+
+In the `text` property will be temporarily store the name of the `svg` file.
+
+The initial modal we are going to implement:
+
+
+The one we are going to implement in a second stage:
+
+And a more elaborated proposal (todo after the alfa deployment):
+
+# Properties edit
+
+About properties edition (sidebar), we will add to props:
+  - Icon (show the name and a button [...] to change the icon (this will display the modal dialog).
+  - Size (with the the five t-shirt sizes options: XS, S, M, L, XL)
