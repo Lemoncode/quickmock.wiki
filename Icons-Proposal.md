@@ -52,3 +52,34 @@ const IconCollection : IconInfo[] = [
    {name: "About", filename: "about.svg",searchTerms: ["about", "group", "people"], categories: ["IT"]},    
 ]
 ```
+
+# Model
+
+About the Shape model we will add to optional `OtherProps`:
+
+_./src/core/model/index.ts_
+
+```diff
++ type IconSize = "XS"| "S" | "M" | "L" | "XL"; 
+
+export interface OtherProps {
+  stroke?: string;
+  backgroundColor?: string;
++ icon?: IconInfo;
++ iconSize? : IconSize;
+}
+
+export interface ShapeModel {
+  id: string;
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+  type: ShapeType;
+  allowsInlineEdition: boolean;
+  hasLateralTransformer: boolean;
+  editType?: EditType;
+  text?: string;
+  otherProps?: OtherProps;
+}
+```
