@@ -2,7 +2,7 @@
 * [Tutorial for adding new shapes (EN)](https://github.com/Lemoncode/quickmock/wiki/Tutorial-for-adding-new-shapes)
 * [Handling text in React Konva (EN)](https://github.com/Lemoncode/quickmock/wiki/Handling-text-in-React-Konva)
 * [Export Konva canvas to PNG (ESP)](https://github.com/Lemoncode/quickmock/wiki/Tutorial:-Exportaci%C3%B3n-de-un-canvas-como-imagen-con-Konva-react-(spanish-version))
-
+* [Icons Proposal](icons-proposal)
 ## Roadmap
 
 ### Community preview
