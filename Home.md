@@ -13,13 +13,13 @@
 
 - Adjust size and proportions to a reference
 
-- Basic Shapes
+- ✅ Basic Shapes
 
 - Rich Shapes
 
-- Other Shapes
+- Text Shapes
 
-- Inline Multiline Editing
+- ✅ Inline Multiline Editing
 
 - Table Component
 
