@@ -21,13 +21,13 @@
 
 - 🟢 Inline Multiline Editing
 
-- Table Component
+- 🔴 Table Component
 
-- ⏳ Richer and More Specific Properties Panel for Some Shapes
+- 🟡 Richer and More Specific Properties Panel for Some Shapes
 
-- Image Component
+- 🔴 Image Component
 
-- ⏳ Icon Component
+- 🟡 Icon Component
 
 ### Version 0.9
 
