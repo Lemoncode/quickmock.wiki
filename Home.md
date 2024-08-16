@@ -7,27 +7,27 @@
 
 ### Community preview
 
-- Landing Page
+- 🔴 Landing Page
 
-- About Us
+- 🟡 About Us
 
-- Adjust size and proportions to a reference
+- 🟡 Adjust size and proportions to a reference
 
-- ✅ Basic Shapes
+- 🟢 Basic Shapes
 
-- Rich Shapes
+- 🟡 Rich Shapes
 
-- Text Shapes
+- 🟡 Text Shapes
 
-- ✅ Inline Multiline Editing
+- 🟢 Inline Multiline Editing
 
 - Table Component
 
-- Richer and More Specific Properties Panel for Some Shapes
+- ⏳ Richer and More Specific Properties Panel for Some Shapes
 
 - Image Component
 
-- Icon Component
+- ⏳ Icon Component
 
 ### Version 0.9
 
