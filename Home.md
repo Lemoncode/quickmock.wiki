@@ -9,7 +9,7 @@
 
 - 🔴 Landing Page
 
-- 🟡 About Us
+- 🟢 About Us
 
 - 🟡 Adjust size and proportions to a reference
 
@@ -21,11 +21,11 @@
 
 - 🟢 Inline Multiline Editing
 
-- 🔴 Table Component
+- 🟡 Table Component
 
 - 🟡 Richer and More Specific Properties Panel for Some Shapes
 
-- 🔴 Image Component
+- 🟡 Image Component
 
 - 🟡 Icon Component
 
