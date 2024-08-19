@@ -17,7 +17,7 @@
 
 - 🟡 Rich Shapes
 
-- 🟡 Text Shapes
+- 🟢 Text Shapes
 
 - 🟢 Inline Multiline Editing
 
