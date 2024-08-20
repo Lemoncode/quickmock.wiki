@@ -11,6 +11,10 @@
 
 - 🟢 About Us
 
+- 🟡 File Save / Open
+
+- 🟡 Undo / Redo
+
 - 🟡 Adjust size and proportions to a reference
 
 - 🟢 Basic Shapes
@@ -25,9 +29,9 @@
 
 - 🟡 Richer and More Specific Properties Panel for Some Shapes
 
-- 🟡 Image Component
+- 🟢 Image Component
 
-- 🟡 Icon Component
+- 🟢 Icon Component
 
 ### Version 0.9
 
