@@ -19,13 +19,13 @@
 
 - 🟢 Basic Shapes
 
-- 🟡 Rich Shapes
+- 🟢 Rich Shapes
 
 - 🟢 Text Shapes
 
 - 🟢 Inline Multiline Editing
 
-- 🟡 Table Component
+- 🟢 Table Component
 
 - 🟡 Richer and More Specific Properties Panel for Some Shapes
 
