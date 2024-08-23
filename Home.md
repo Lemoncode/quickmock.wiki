@@ -7,11 +7,11 @@
 
 ### Community preview
 
-- 🔴 Landing Page
+- 🟡 Landing Page
 
 - 🟢 About Us
 
-- 🟡 File Save / Open
+- 🟢 File Save / Open
 
 - 🟡 Undo / Redo
 
