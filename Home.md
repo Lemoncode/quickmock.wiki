@@ -13,7 +13,7 @@
 
 - 🟢 File Save / Open
 
-- 🟡 Undo / Redo
+- 🟢 Undo / Redo
 
 - 🟡 Adjust size and proportions to a reference
 
