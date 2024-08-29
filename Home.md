@@ -37,8 +37,11 @@
 
 - More Shapes
 
-
 - Multiple Selection
+
+- Mobile / Tablet
+
+- Multiple scenes (left side panel)
 
 - Copy-Paste from Clipboard
 
