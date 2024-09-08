@@ -36,22 +36,25 @@
 Bonus
 
 - 🟢 Multiple Selection
+
 - 🟢 Rich Properties
 
 
 ### Version 0.9
 
-- Mobile / Tablet
+- 🔴 Mobile / Tablet
 
-- Multiple scenes (left side panel)
+- 🔴 Multiple scenes (left side panel)
 
-- Refactor code
+- 🔴 Refactor code
 
-- Stabilize
+- 🔴 Stabilize
 
-- End 2 End tests
+- 🔴 End 2 End tests
 
-- More Shapes
+- 🔴 More Shapes
+
+- 🔴 Multiple selection common properties
 
 
 ### Version 1.0
