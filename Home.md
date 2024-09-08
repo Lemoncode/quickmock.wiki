@@ -52,6 +52,8 @@ Bonus
 
 - 🔴 Stabilize
 
+- 🔴 Add more unit test support to critical parts
+
 - 🔴 End 2 End tests
 
 - 🔴 More Shapes
