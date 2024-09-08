@@ -7,7 +7,7 @@
 
 ### Community preview
 
-- 🟡 Landing Page
+- 🟢 Landing Page
 
 - 🟢 About Us
 
@@ -15,7 +15,7 @@
 
 - 🟢 Undo / Redo
 
-- 🟡 Adjust size and proportions to a reference
+- 🟢 Adjust size and proportions to a reference
 
 - 🟢 Basic Shapes
 
@@ -27,7 +27,7 @@
 
 - 🟢 Table Component
 
-- 🟡 Richer and More Specific Properties Panel for Some Shapes
+- 🟢 Richer and More Specific Properties Panel for Some Shapes
 
 - 🟢 Image Component
 
@@ -37,13 +37,15 @@
 
 - More Shapes
 
-- Multiple Selection
+- 🟢 Multiple Selection
 
 - Mobile / Tablet
 
 - Multiple scenes (left side panel)
 
 - Copy-Paste from Clipboard
+
+- End 2 End tests
 
 ### Version 1.0
 
