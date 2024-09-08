@@ -33,20 +33,30 @@
 
 - 🟢 Icon Component
 
-### Version 0.9
-
-- More Shapes
+Bonus
 
 - 🟢 Multiple Selection
+- 🟢 Rich Properties
+
+
+### Version 0.9
 
 - Mobile / Tablet
 
 - Multiple scenes (left side panel)
 
-- Copy-Paste from Clipboard
+- Refactor code
+
+- Stabilize
 
 - End 2 End tests
+
+- More Shapes
+
 
 ### Version 1.0
 
 - Accessible
+
+- Copy-Paste from Clipboard
+
