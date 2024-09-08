@@ -33,6 +33,8 @@
 
 - 🟢 Icon Component
 
+- 🔴 Continuous Deployment
+
 Bonus
 
 - 🟢 Multiple Selection
