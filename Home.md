@@ -33,7 +33,7 @@
 
 - 🟢 Icon Component
 
-- 🔴 Continuous Deployment
+- 🟢 Continuous Deployment
 
 Bonus
 
@@ -62,6 +62,7 @@ Bonus
 
 - 🔴 Multiple selection common properties
 
+- 🔴 Lorem ipsum generator in TexArea or paragraph
 
 ### Version 1.0
 
