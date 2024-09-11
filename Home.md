@@ -64,6 +64,8 @@ Bonus
 
 - 🔴 Lorem ipsum generator in TexArea or paragraph
 
+- 🔴 Translate all the comment in spanish to english
+
 ### Version 1.0
 
 - Accessible
