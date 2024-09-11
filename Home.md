@@ -50,6 +50,8 @@ Bonus
 
 - 🔴 Refactor code
 
+- 🔴 Good practices components
+
 - 🔴 Stabilize
 
 - 🔴 Add more unit test support to critical parts
