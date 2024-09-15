@@ -44,19 +44,19 @@ Bonus
 
 ### Version 0.9
 
-- 🔴 Mobile / Tablet
+- 🟡 [Leticia] Mobile / Tablet
 
-- 🔴 Multiple scenes (left side panel)
+- 🟡 [Braulio to split] Multiple scenes (left side panel)
 
 - 🔴 Refactor code
 
-- 🔴 Good practices components
+- 🟡 [Leticia to start] Good practices components and standards
 
-- 🔴 Stabilize
+- 🟡 Stabilize
 
 - 🔴 Add more unit test support to critical parts
 
-- 🔴 End 2 End tests
+- 🟡 [Dani initial plumbing] End 2 End tests
 
 - 🔴 More Shapes
 
@@ -64,7 +64,7 @@ Bonus
 
 - 🔴 Lorem ipsum generator in TexArea or paragraph
 
-- 🔴 Translate all the comment in spanish to english
+- 🔴 Translate all the comments in spanish to english
 
 ### Version 1.0
 
